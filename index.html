@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Vídeos Favoritos</title>
+    <style>
+        /* Estilos gerais para o corpo da página */
+        body {
+            font-family: Arial, sans-serif; /* Define a fonte do texto para Arial ou outra sans-serif genérica */
+            background-color: #ffffff; /* Cor de fundo suave para toda a página */
+            display: flex; /* Habilita o Flexbox para centralização */
+            justify-content: center; /* Centraliza o conteúdo horizontalmente no body */
+            align-items: center; /* Centraliza o conteúdo verticalmente no body */
+            min-height: 100vh; /* Garante que o body ocupe no mínimo 100% da altura da tela (viewport height) */
+            margin: 0; /* Remove a margem padrão do body */
+        }
+
+        /* Estilos para o container principal que envolve todo o conteúdo do site */
+        .container {
+            background-color: #0a8ce2; /* Cor de fundo branca para o container */
+            padding: 30px; /* Espaçamento interno de 30px em todas as direções */
+            border-radius: 8px; /* Arredonda as bordas do container */
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Adiciona uma sombra suave ao container */
+            text-align: center; /* Centraliza o texto e elementos em linha dentro do container */
+            width: 90%; /* Define a largura do container para 90% da largura do elemento pai */
+            max-width: 800px; /* Define uma largura máxima para o container, evitando que ele fique muito largo em telas grandes */
+        }
+
+        /* Estilos para o título principal da página (Meus Vídeos Favoritos) */
+        h1 {
+            color: #333; /* Cor do texto do título */
+            margin-bottom: 20px; /* Margem inferior de 20px abaixo do título */
+        }
+
+        /* Estilos para cada 'wrapper' de vídeo individual */
+        .video-wrapper {
+            margin-bottom: 30px; /* Margem inferior para separar cada bloco de vídeo */
+            border: 1px solid #ddd; /* Borda fina e clara ao redor de cada bloco de vídeo */
+            padding: 10px; /* Espaçamento interno dentro de cada bloco de vídeo */
+            border-radius: 5px; /* Arredonda as bordas de cada bloco de vídeo */
+            background-color: #fafafa; /* Cor de fundo muito clara para cada bloco de vídeo */
+        }
+
+        /* Estilos para o container do vídeo incorporado (responsivo) */
+        .video-container {
+            position: relative; /* Define o posicionamento relativo para permitir o posicionamento absoluto do iframe */
+            padding-bottom: 56.25%; /* Cria um espaço para o vídeo manter a proporção 16:9 (altura é 56.25% da largura) */
+            height: 0; /* Zera a altura inicial para que o padding-bottom defina a altura */
+            overflow: hidden; /* Esconde qualquer conteúdo que exceda o container */
+            max-width: 100%; /* Garante que o container do vídeo não exceda 100% da largura do pai */
+            background: #000; /* Cor de fundo preta, visível antes do vídeo carregar */
+            margin: 0 auto; /* Centraliza o container do vídeo horizontalmente usando margens automáticas */
+        }
+
+        /* Estilos para o iframe do vídeo do YouTube dentro do container */
+        .video-container iframe {
+            position: absolute; /* Posiciona o iframe de forma absoluta dentro do seu container pai */
+            top: 0; /* Alinha o topo do iframe ao topo do container */
+            left: 0; /* Alinha a esquerda do iframe à esquerda do container */
+            width: 100%; /* Faz o iframe ocupar 100% da largura do container */
+            height: 100%; /* Faz o iframe ocupar 100% da altura do container */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Meus Vídeos Favoritos</h1>
+
+        <p>Olá, bem-vindo(a) à minha página de vídeos favoritos! Abaixo, você pode ver alguns vídeos que eu gosto.</p>
+
+        <div class="video-wrapper">
+            <h3>Vídeo 1</h3>
+            <div class="video-container">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/NlGaUlbh52Y?si=5k6WcjJeUwPu19A0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>  
+                </div>
+            <p>Este é um vídeo incrível sobre a Odisséia.</p>
+        </div>
+
+        <div class="video-wrapper">
+            <h3>Vídeo 2</h3>
+            <div class="video-container">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QXeYVV1zcUc?si=rTbTwNGkP7gWyDcv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+        <div class="video-wrapper">
+            <h3>Vídeo 3</h3>
+            <div class="video-container">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Wm_Ayf_adXo?si=-KiI8PiCXtvePnSO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+        <div class="video-wrapper">
+            <h3>Vídeo 4</h3>
+            <div class="video-container">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/OiaNekenThU?si=J8NP_4wnvjUCspgt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+        <div class="video-wrapper">
+            <h3>Vídeo 5</h3>
+            <div class="video-container">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/_N15ek-uTl0?si=8JNbsY7tkYV87Yf5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+        <div class="video-wrapper">
+            <h3>Vídeo 6</h3>
+            <div class="video-container">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/2JFLwhARquw?si=OibevAsS1PM4kZOd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+        <div class="video-wrapper">
+            <h3>Vídeo 7</h3>
+            <div class="video-container">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/tso8nSWnENM?si=4l4UeGdsmEEoWUdu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+        <div class="video-wrapper">
+            <h3>Vídeo 8</h3>
+            <div class="video-container">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/PbVJaMIrQ7g?si=S0RB7glN_3_AaDS8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+        <div class="video-wrapper">
+            <h3>Vídeo 9</h3>
+            <div class="video-container">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qYDms9Z-02A?si=JWK4c9gb03NMYQhy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+        <div class="video-wrapper">
+            <h3>Vídeo 10</h3>
+            <div class="video-container">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/h84fYAsvsco?si=RxB8XwLZ7467_hTy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>  
+                </div>
+        </div>
+
+         <div class="video-wrapper">
+            <h3>Vídeo 11</h3>
+            <div class="video-container">
+             <iframe width="560" height="315" src="https://www.youtube.com/embed/lpVWEq_wIrs?si=KOTMiTlp3t531BQv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+          <div class="video-wrapper">
+            <h3>Vídeo 12</h3>
+            <div class="video-container">
+             <iframe width="560" height="315" src="https://www.youtube.com/embed/dA8R3XNdXjQ?si=LUhDdM4EAkOXyKoP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+          <div class="video-wrapper">
+            <h3>Vídeo 13</h3>
+            <div class="video-container">
+             <iframe width="560" height="315" src="https://www.youtube.com/embed/zJhJ5E1hK2A?si=kRisT_FIwt2e7b-9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+          <div class="video-wrapper">
+            <h3>Vídeo 14</h3>
+            <div class="video-container">
+             <iframe width="560" height="315" src="https://www.youtube.com/embed/L6mKXsGq81I?si=TXJiycEv0S9R6RMe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+          <div class="video-wrapper">
+            <h3>Vídeo 15</h3>
+            <div class="video-container">
+             <iframe width="560" height="315" src="https://www.youtube.com/embed/ZfoV0GdRVIo?si=xUof5Lyhayn_cKyf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        </div>
+
+          <div class="video-wrapper">
+            <h3>Vídeo 16</h3>
+            <div class="video-container">
+             <iframe width="560" height="315" src="https://www.youtube.com/embed/hkD7Votagj0?si=Cr1F6oZHwlxPjLdv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+           
+        </div>
+
+        <p>Espero que você goste dos vídeos!</p>
+    </div>
+</body>
+</html>
